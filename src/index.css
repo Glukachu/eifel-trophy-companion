@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper text-ink font-body antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display tracking-tightish;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-app;
+  }
+  .kicker {
+    @apply font-display font-semibold uppercase tracking-[0.14em] text-[12px] leading-none;
+  }
+  .rule {
+    @apply h-px w-full bg-line;
+  }
+  .navi-btn {
+    @apply inline-flex items-center gap-1.5 rounded-sm border border-ink/25 px-3 py-2 text-[13px] font-medium
+           text-ink transition-colors active:scale-[0.98] active:bg-ink active:text-paper;
+    min-height: 44px;
+  }
+}
+
+.leaflet-container {
+  font-family: 'Barlow', system-ui, sans-serif;
+  background: #e2dccb;
+}
+.poi-pin {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px 999px 999px 2px;
+  transform: rotate(45deg);
+  background: #17150f;
+  border: 2px solid #f3efe5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+.poi-pin.is-accent {
+  background: #d4242f;
+}
+.poi-pin svg {
+  transform: rotate(-45deg);
+  color: #f3efe5;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 4px;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.live-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Eifel Trophy">
+  <rect width="512" height="512" rx="96" fill="#17150f"/>
+  <rect x="120" y="96" width="40" height="320" rx="6" fill="#f3efe5"/>
+  <g fill="#d4242f">
+    <rect x="176" y="120" width="56" height="56"/>
+    <rect x="288" y="120" width="56" height="56"/>
+    <rect x="232" y="176" width="56" height="56"/>
+    <rect x="344" y="176" width="48" height="56"/>
+    <rect x="176" y="232" width="56" height="56"/>
+    <rect x="288" y="232" width="56" height="56"/>
+  </g>
+  <g fill="#f3efe5">
+    <rect x="232" y="120" width="56" height="56"/>
+    <rect x="344" y="120" width="48" height="56"/>
+    <rect x="176" y="176" width="56" height="56"/>
+    <rect x="288" y="176" width="56" height="56"/>
+    <rect x="232" y="232" width="56" height="56"/>
+    <rect x="344" y="232" width="48" height="56"/>
+  </g>
+</svg>
